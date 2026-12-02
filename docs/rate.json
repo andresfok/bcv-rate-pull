@@ -1,8 +1,8 @@
 {
   "currency_pair": "USD/VES",
-  "rate": "930.00320000",
-  "date_ve": "2026-12-01",
-  "fetched_at_utc": "2026-12-01T15:49:36.470319+00:00",
+  "rate": "934.29540000",
+  "date_ve": "2026-12-02",
+  "fetched_at_utc": "2026-12-02T21:33:02.752893+00:00",
   "source": "Banco Central de Venezuela",
   "source_url": "https://www.bcv.org.ve/"
 }
